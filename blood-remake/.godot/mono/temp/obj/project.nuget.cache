@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "ag7iLeOqFRM=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\HP\\Desktop\\martin\\desarrollos\\remake Blood\\blood-remake\\Blood Remake.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\HP\\Desktop\\martin\\desarrollos\\remake Blood\\blood-remake\\.godot\\mono\\temp\\nuget\\godot.sourcegenerators\\4.7.2\\godot.sourcegenerators.4.7.2.nupkg.sha512",
+    "C:\\Users\\HP\\Desktop\\martin\\desarrollos\\remake Blood\\blood-remake\\.godot\\mono\\temp\\nuget\\godotsharp\\4.7.2\\godotsharp.4.7.2.nupkg.sha512",
+    "C:\\Users\\HP\\Desktop\\martin\\desarrollos\\remake Blood\\blood-remake\\.godot\\mono\\temp\\nuget\\godotsharpeditor\\4.7.2\\godotsharpeditor.4.7.2.nupkg.sha512"
+  ],
+  "logs": []
+}
